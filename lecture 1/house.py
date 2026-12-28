@@ -4,7 +4,7 @@ name = input("what's your name? ")
 # case 1: 
 if name == "Harry":
     print("Griffindor")
-elif name == "Hermione":
+elif name == "hermione":
     print("Griffindor")
 elif name == "Ron":
     print("Griffindor")
@@ -14,7 +14,7 @@ else :
     print("who? ")
 
 # case 2: use of "or" = T or F or F = True
-if name == "Harry" or name == "Hermione" or name == "Ron":
+if name == "Harry" or name == "hermione" or name == "Ron":
     print("Griffindor")
 elif name == "Draco":
     print("Slytherin")
@@ -38,7 +38,7 @@ match name:
 
 # case 2:
 match name:
-    case "HARRY" | "HERMIONE" | "RON":
+    case "HARRY" | "hermione" | "RON":
         print("GRIFFINDOR")
     case "DRACO":
             print("SLYTHERIN")
